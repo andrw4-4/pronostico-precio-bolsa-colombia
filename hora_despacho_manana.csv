@@ -344,3 +344,6 @@ consulta,metrica,ultimo
 2026-12-14 23:56,CostMargDesp,2026-12-14
 2026-12-14 23:56,GeneProgDesp,2026-12-14
 2026-12-14 23:56,DispoDeclarada,2026-12-14
+2026-12-15 20:00,CostMargDesp,2026-12-17
+2026-12-15 20:00,GeneProgDesp,error ContentTypeError
+2026-12-15 20:00,DispoDeclarada,
